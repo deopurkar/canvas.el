@@ -127,7 +127,7 @@
 	  (file-relative-name full-filename canvas-local-base-directory))
 	 (filename (file-name-nondirectory base-relative-filename))
 	 (folder (file-name-directory base-relative-filename)))
-    (when (y-or-n-p (format "Uploading %s in folder %s." filename folder))
+    (when (y-or-n-p (format "Uploading %s in folder %s%s." filename canvas-base-url folder))
       (canvas--log (format "Uploading %s in folder %s." filename folder))
       (request (concat canvas-base-url "files")
 	:type "POST"
